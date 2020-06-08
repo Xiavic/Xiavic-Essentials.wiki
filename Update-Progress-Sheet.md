@@ -10,6 +10,7 @@
 * May 2nd - 29%
 * May 6th - 31%
 * May 20th - 39%
+* June 6th - 48%
 *
 * 
 * June 20th - 100% ( Expected Full Release )
